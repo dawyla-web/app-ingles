@@ -7,7 +7,16 @@ import random # <--- Biblioteca para sortear
 from audio_recorder_streamlit import audio_recorder
 
 # --- Configuração da Página ---
-st.set_page_config(page_title="English Master Suite", layout="centered", page_icon="🇬🇧")
+st.set_page_config(page_title="English Master Suite", layout="centered", page_icon="🇬🇧")# --- CÓDIGO PARA ESCONDER MENU E RODAPÉ ---
+hide_streamlit_style = """
+            <style>
+            #MainMenu {visibility: hidden;}
+            footer {visibility: hidden;}
+            header {visibility: hidden;}
+            </style>
+            """
+st.markdown(hide_streamlit_style, unsafe_allow_html=True)
+# ------------------------------------------
 
 # --- MENU PRINCIPAL ---
 st.sidebar.title("🇬🇧 English Master")
