@@ -7,32 +7,30 @@ import random # <--- Biblioteca para sortear
 from audio_recorder_streamlit import audio_recorder
 
 # --- Configuração da Página ---
-st.set_page_config(page_title="English Master Suite", layout="centered", page_icon="🇬🇧")# --- CÓDIGO CSS AVANÇADO PARA REMOVER TUDO ---
+st.set_page_config(page_title="English Master Suite", layout="centered", page_icon="🇬🇧")# --- CÓDIGO CORRIGIDO PARA CELULAR ---
 hide_streamlit_style = """
             <style>
-            /* 1. Remove o botão de menu, o cabeçalho e o rodapé padrão */
-            #MainMenu {visibility: hidden;}
+            /* 1. Esconde o rodapé e o menu hambúrguer padrão do Streamlit (opcional) */
+            #MainMenu {visibility: visible;} /* MUDADO PARA VISIBLE PARA VOCÊ VER AS OPÇÕES */
             footer {visibility: hidden;}
-            header {visibility: hidden;}
             
-            /* 2. Remove a barra colorida no topo e o espaço vazio */
-            [data-testid="stHeader"] {
-                display: none;
-            }
-            
-            /* 3. Tenta remover o botão "Hosted with Streamlit" específico */
+            /* 2. Esconde apenas o botão de Deploy e a barra colorida, mas MANTÉM o cabeçalho para o menu funcionar */
             .stDeployButton {
                 display: none;
             }
+            [data-testid="stDecoration"] {
+                display: none;
+            }
             
-            /* 4. Sobe o conteúdo para o topo da tela (remove o espaço branco extra) */
+            /* 3. Ajusta o topo para não ficar com espaço branco gigante, mas deixa espaço para o botão do menu */
             .block-container {
-                padding-top: 0rem !important;
+                padding-top: 2rem !important; 
                 padding-bottom: 0rem !important;
             }
             </style>
             """
 st.markdown(hide_streamlit_style, unsafe_allow_html=True)
+# ---------------------------------------------
 # ---------------------------------------------
 # ------------------------------------------
 
